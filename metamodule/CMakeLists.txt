@@ -1,6 +1,8 @@
 cmake_minimum_required(VERSION 3.22)
 
-set(METAMODULE_SDK_DIR ${CMAKE_CURRENT_LIST_DIR}/../metamodule-plugin-sdk)
+if("${METAMODULE_SDK_DIR}" STREQUAL "")
+    set(METAMODULE_SDK_DIR ${CMAKE_CURRENT_LIST_DIR}/../metamodule-plugin-sdk)
+endif()
 
 message("METAMODULE_SDK_DIR set to ${METAMODULE_SDK_DIR}")
 
@@ -18,10 +20,10 @@ set (SOURCE_DIR ${CMAKE_CURRENT_LIST_DIR}/../src)
 
 target_sources(schlappiengineering
         PRIVATE
-        ${SOURCE_DIR}/btfld.cpp
-        ${SOURCE_DIR}/btmx.cpp
+        ${SOURCE_DIR}/metamodule/btfld.cpp
+        ${SOURCE_DIR}/metamodule/btmx.cpp
         ${SOURCE_DIR}/plugin.cpp
-        ${SOURCE_DIR}/nibbler.cpp
+        ${SOURCE_DIR}/metamodule/nibbler.cpp
         ${SOURCE_DIR}/plugin.hpp
 )
 
