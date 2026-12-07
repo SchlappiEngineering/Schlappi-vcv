@@ -1,6 +1,8 @@
 cmake_minimum_required(VERSION 3.22)
 
-set(METAMODULE_SDK_DIR ${CMAKE_CURRENT_LIST_DIR}/../metamodule-plugin-sdk)
+if("${METAMODULE_SDK_DIR}" STREQUAL "")
+    set(METAMODULE_SDK_DIR ${CMAKE_CURRENT_LIST_DIR}/../metamodule-plugin-sdk)
+endif()
 
 message("METAMODULE_SDK_DIR set to ${METAMODULE_SDK_DIR}")
 
