@@ -20,10 +20,10 @@ set (SOURCE_DIR ${CMAKE_CURRENT_LIST_DIR}/../src)
 
 target_sources(schlappiengineering
         PRIVATE
-        ${SOURCE_DIR}/btfld.cpp
-        ${SOURCE_DIR}/btmx.cpp
+        ${SOURCE_DIR}/metamodule/btfld.cpp
+        ${SOURCE_DIR}/metamodule/btmx.cpp
         ${SOURCE_DIR}/plugin.cpp
-        ${SOURCE_DIR}/nibbler.cpp
+        ${SOURCE_DIR}/metamodule/nibbler.cpp
         ${SOURCE_DIR}/plugin.hpp
 )
 
